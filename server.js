@@ -14,7 +14,7 @@ connectDB();
 app.get('/books/bestselling', async (req, res) => {
   try {
     const books = await Books.find({
-      rating: { $gt: 4.5 },
+      rating: { $gt: 4.6 },
       likes: { $gt: 90000 }
     });
     res.status(200).json(books);
@@ -25,6 +25,14 @@ app.get('/books/bestselling', async (req, res) => {
 app.get('/books', async (req, res) => {
   try {
     const books = await Books.find();
+    res.status(200).json(books);
+  } catch (error) {
+    res.status(500).json({ message: error.message });
+  }
+});
+app.get('/books/top-likes', async (req, res) => {
+  try {
+    const books = await Books.find({ likes: { $gt: 10000 } }).sort({ likes: -1 });
     res.status(200).json(books);
   } catch (error) {
     res.status(500).json({ message: error.message });

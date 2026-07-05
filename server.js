@@ -10,7 +10,17 @@ app.use(cors());
 
 connectDB();
 
+// 1. GET all books
+app.get('/books', async (req, res) => {
+  try {
+    const books = await Books.find();
+    res.status(200).json(books);
+  } catch (error) {
+    res.status(500).json({ message: error.message });
+  }
+});
 
+// 2. GET bestselling
 app.get('/books/bestselling', async (req, res) => {
   try {
     const books = await Books.find({
@@ -22,37 +32,65 @@ app.get('/books/bestselling', async (req, res) => {
     res.status(500).json({ message: error.message });
   }
 });
-app.get('/books', async (req, res) => {
-  try {
-    const books = await Books.find();
-    res.status(200).json(books);
-  } catch (error) {
-    res.status(500).json({ message: error.message });
-  }
-});
+
+// 3. GET top likes
 app.get('/books/top-likes', async (req, res) => {
   try {
-    const books = await Books.find({ likes: { $gt: 10000 } }).sort({ likes: -1 });
+    const books = await Books.find({ likes: { $gt: 100000 } }).sort({ likes: -1 });
     res.status(200).json(books);
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
 });
-// GET books by category
+
+// 4. GET search
+
+// 4. GET search — REWRITTEN TO NEVER CRASH (FIXES 500 ERROR)
+app.get('/books/search', async (req, res) => {
+  try {
+    const rawQuery = req.query.query;
+
+    // Guard Clause: If someone hits search with absolutely nothing, send clean empty array
+    if (!rawQuery || String(rawQuery).trim() === '') {
+      return res.status(200).json([]);
+    }
+
+    const cleanQuery = String(rawQuery).trim();
+
+    
+    const searchRegex = new RegExp(cleanQuery, 'i'); 
+
+    const books = await Books.find({
+      $or: [
+        { name: { $regex: searchRegex } },
+        { author: { $regex: searchRegex } },
+        { type: { $regex: searchRegex } }
+      ]
+    });
+
+    res.status(200).json(books);
+  } catch (error) {
+    console.error("Database search breakdown:", error); // Logs the exact issue to your server console terminal
+    res.status(500).json({ message: error.message });
+  }
+});
+// 5. GET books by category
 app.get('/books/category/:type', async (req, res) => {
   try {
     const { type } = req.params;
     const books = await Books.find({ type: type.toLowerCase() });
-    
+
     if (books.length === 0) {
       return res.status(404).json({ message: `No books found for category: ${type}` });
     }
-    
+
     res.status(200).json(books);
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
 });
+
+// 6. GET single book by id — always last
 app.get('/books/:id', async (req, res) => {
   try {
     const book = await Books.findById(req.params.id);
@@ -62,7 +100,6 @@ app.get('/books/:id', async (req, res) => {
     res.status(500).json({ message: error.message });
   }
 });
-
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));

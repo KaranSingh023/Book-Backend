@@ -13,6 +13,7 @@ const BooksData = JSON.parse(JsonData)
 
 async function SeedData() {
   try {
+    await Books.deleteMany();
     await Books.insertMany(BooksData);
     console.log(`✅ Successfully seeded ${BooksData.length} books`);
   } catch (error) {

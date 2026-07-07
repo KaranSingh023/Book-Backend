@@ -89,7 +89,22 @@ app.get('/books/category/:type', async (req, res) => {
     res.status(500).json({ message: error.message });
   }
 });
+// GET Top Rated Books (Rating > 4.7)
+app.get('/books/top-rated', async (req, res) => {
+  try {
+    
+    const topRatedBooks = await Books.find({ rating: { $gt: 4.7 } })
+      .sort({ rating: -1 }); 
 
+    if (topRatedBooks.length === 0) {
+      return res.status(404).json({ message: "No books found with a rating above 4.7" });
+    }
+
+    res.status(200).json(topRatedBooks);
+  } catch (error) {
+    res.status(500).json({ message: error.message });
+  }
+});
 // 6. GET single book by id — always last
 app.get('/books/:id', async (req, res) => {
   try {

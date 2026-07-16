@@ -1,18 +1,17 @@
-
-const dns = require('node:dns/promises');
-dns.setServers(['8.8.8.8', '8.8.4.4']);
 const mongoose = require('mongoose');
 require("dotenv").config();
 
+let isConnected = false;
+
 const connectDB = async () => {
+  if (isConnected) return;
   try {
     const conn = await mongoose.connect(process.env.MONGO_URI);
+    isConnected = true;
     console.log(`MongoDB Connected: ${conn.connection.host}`);
   } catch (error) {
     console.error(`Database Connection Error: ${error.message}`);
-    process.exit(1); 
   }
 };
 
 module.exports = connectDB;
-

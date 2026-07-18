@@ -488,7 +488,7 @@
     "type": "health",
     "pricing": 17.0,
     "likes": 52000,
-    "rating": 4.6,
+    "rating": 2.0,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/1594200823-L.jpg"
   },
   {
@@ -500,7 +500,7 @@
     "type": "economics",
     "pricing": 24.99,
     "likes": 110000,
-    "rating": 4.7,
+    "rating": 2.6,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0066620996-L.jpg"
   },
   {
@@ -512,7 +512,7 @@
     "type": "cooking",
     "pricing": 26.99,
     "likes": 23000,
-    "rating": 4.8,
+    "rating": 2.0,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/160774273X-L.jpg"
   },
   {
@@ -524,7 +524,7 @@
     "type": "travelling",
     "pricing": 15.99,
     "likes": 14000,
-    "rating": 4.4,
+    "rating": 2.4,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0446580260-L.jpg"
   },
   {
@@ -536,7 +536,7 @@
     "type": "tech",
     "pricing": 49.99,
     "likes": 28000,
-    "rating": 4.6,
+    "rating": 1.3,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0201633612-L.jpg"
   },
   {
@@ -548,7 +548,7 @@
     "type": "history",
     "pricing": 18.0,
     "likes": 61000,
-    "rating": 4.7,
+    "rating": 3.4,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0743226712-L.jpg"
   },
   {
@@ -560,7 +560,7 @@
     "type": "novel",
     "pricing": 7.99,
     "likes": 104000,
-    "rating": 4.5,
+    "rating": 3.2,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0141439475-L.jpg"
   },
   {
@@ -572,7 +572,7 @@
     "type": "romance",
     "pricing": 11.99,
     "likes": 215000,
-    "rating": 4.7,
+    "rating": 2.7,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0525478817-L.jpg"
   },
   {
@@ -584,7 +584,7 @@
     "type": "self help",
     "pricing": 16.0,
     "likes": 77000,
-    "rating": 4.7,
+    "rating": 2.0,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/159240733X-L.jpg"
   },
   {
@@ -596,7 +596,7 @@
     "type": "health",
     "pricing": 21.99,
     "likes": 32000,
-    "rating": 4.4,
+    "rating": 1.3,
     "cover_image_url": "https://covers.openlibrary.org/b/isbn/0062428390-L.jpg"
   }
 ] 

@@ -45,7 +45,7 @@
     "pricing": 15.0,
     "likes": 12400,
     "rating": 4.4,
-    "cover_image_url": "https://www.postermywall.com/index.php/art/template/9e23f0c4b8c67e0e20bb4e544b25d198/white-professional-the-power-of-gut-health-bo-design-template"
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/0399583602-L.jpg"
   },
   {
     "id": 5,
@@ -357,7 +357,7 @@
     "pricing": 12.0,
     "likes": 112000,
     "rating": 4.6,
-    "cover_image_url": "https://covers.openlibrary.org/b/isbn/0143124544-L.jpg"
+    "cover_image_url": "https://covers.openlibrary.org/b/id/15222783-L.jpg"
   },
   {
     "id": 31,
@@ -417,7 +417,7 @@
     "pricing": 14.95,
     "likes": 11000,
     "rating": 4.3,
-    "cover_image_url": "https://covers.openlibrary.org/b/isbn/0395207085-L.jpg"
+    "cover_image_url": "https://covers.openlibrary.org/b/id/4961037-L.jpg"
   },
   {
     "id": 36,
@@ -453,20 +453,9 @@
     "pricing": 11.99,
     "likes": 13900,
     "rating": 4.2,
-    "cover_image_url": "https://covers.openlibrary.org/b/isbn/030747531X-L.jpg"
+    "cover_image_url": "https://covers.openlibrary.org/b/id/14414405-L.jpg"
   },
-  {
-    "id": 39,
-    "name": "Sense and Sensibility",
-    "author": "Jane Austen",
-    "release_year": 1811,
-    "publisher": "Military Library",
-    "type": "romance",
-    "pricing": 8.5,
-    "likes": 46000,
-    "rating": 4.5,
-    "cover_year_url": "https://covers.openlibrary.org/b/isbn/0141439661-L.jpg"
-  },
+  
   {
     "id": 40,
     "name": "Grit",
@@ -573,7 +562,7 @@
     "pricing": 11.99,
     "likes": 215000,
     "rating": 2.7,
-    "cover_image_url": "https://covers.openlibrary.org/b/isbn/0525478817-L.jpg"
+    "cover_image_url": "https://covers.openlibrary.org/b/id/12021786-L.jpg"
   },
   {
     "id": 49,
@@ -585,7 +574,7 @@
     "pricing": 16.0,
     "likes": 77000,
     "rating": 2.0,
-    "cover_image_url": "https://covers.openlibrary.org/b/isbn/159240733X-L.jpg"
+    "cover_image_url": "https://covers.openlibrary.org/b/id/11188944-L.jpg"
   },
   {
     "id": 50,
@@ -597,6 +586,6 @@
     "pricing": 21.99,
     "likes": 32000,
     "rating": 1.3,
-    "cover_image_url": "https://covers.openlibrary.org/b/isbn/0062428390-L.jpg"
+    "cover_image_url": "https://covers.openlibrary.org/b/id/10104928-L.jpg"
   }
 ] 
